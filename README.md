@@ -11,3 +11,5 @@ This project is a web-based lead generation and scoring dashboard designed to id
 - Rank them using a propensity-to-buy score
 
 The final output is an interactive Streamlit dashboard displaying ranked leads.
+
+---
